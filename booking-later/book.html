@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Remove the next line when the site goes live, so search engines can list it -->
+  <meta name="robots" content="noindex">
+  <title>Book Appointment (Demo) | Dr Shubham Manchanda's Dental Wellness and Aesthetic Center</title>
+  <meta name="description" content="Demo booking form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css?v=12">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="page-title"><div class="wrap"><p class="over">Online Booking Demo</p><h1>Book Appointment</h1><p>Try the booking steps below.</p></div></div>
+    <section><div class="wrap narrow">
+      <div id="booking">
+        <p class="notice"><strong>Demo: this does not book anything.</strong> The times are samples and nothing is sent or saved. For a real appointment, call <a data-tel href="#"><span data-clinic="phoneDisplay"></span></a>.</p>
+        <form id="demo-form" class="panel">
+          <fieldset><label for="service">1. Choose a service (sample list)</label><select id="service"></select></fieldset>
+          <fieldset><legend>2. Choose a day</legend><div class="chips" id="days"></div></fieldset>
+          <fieldset><legend>3. Choose a sample time (India time)</legend><div class="chips" id="slots"></div></fieldset>
+          <button class="btn" type="submit" disabled>Try demo booking</button>
+          <div id="result" class="notice" role="status" hidden></div>
+        </form>
+      </div>
+      <noscript><p class="notice">The booking demo needs JavaScript. Please call +91 99889 97770.</p></noscript>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/config.js?v=12"></script>
+  <script src="js/site.js?v=12"></script>
+  <script src="js/booking.js?v=12"></script>
+</body>
+</html>
